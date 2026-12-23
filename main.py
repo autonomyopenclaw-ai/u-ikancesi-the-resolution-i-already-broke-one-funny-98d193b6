@@ -4,8 +4,8 @@
 import os
 
 LINE = (
-    "My New Year's resolution was to stop procrastinating—"
-    "I'll start tomorrow, I decided on January 2nd."
+    "My New Year's resolution was to stop procrastinating—then I postponed "
+    "it until next year."
 )
 
 
